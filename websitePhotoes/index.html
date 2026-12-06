@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>CityView London | Your Guide to Exploring London</title>
+
+<meta name="description"
+      content="Explore London's attractions, food, culture and transport with CityView London, your guide to visiting the capital.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+    <h1>CityView London</h1>
+
+    <button id="menuButton"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navigation">
+        &#9776;
+    </button>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#attractions">Attractions</a>
+        <a href="#food">Food &amp; Drink</a>
+        <a href="#travel">Travel</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+  
+
+    <main>
+        <section id="home">
+            <h2>Discover London</h2>
+            <p>Explore iconic landmarks, rich history and unforgettable experiences.</p>
+            <a href="#attractions">Explore London</a>
+        </section>
+          <section id="attractions">
+    <h2>Popular Attractions</h2>
+
+    <div class="attraction-container">
+
+        <article class="card">
+            <img src="London_Eye_Twilight.jpg" alt="London Eye at twilight">
+            <h3>London Eye</h3>
+            <p>Enjoy spectacular panoramic views of London from this iconic observation wheel.</p>
+        </article>
+
+        <article class="card">
+            <img src="buckingham palace.jpg" alt="Buckingham Palace">
+            <h3>Buckingham Palace</h3>
+            <p>Discover the famous royal residence and experience British royal heritage.</p>
+        </article>
+
+        <article class="card">
+            <img src="Natural_History_Museum.ipg.jpg" alt="Natural History Museum">
+            <h3>Natural History Museum</h3>
+            <p>Explore fascinating exhibitions, dinosaur fossils and the wonders of the natural world.</p>
+        </article>
+
+    </div>
+</section>
+        
+        </section>
+        <section id="food">
+    <h2>Food &amp; Drink</h2>
+
+    <p>Discover London's diverse food culture,
+       traditional dishes and famous food markets.</p>
+
+    <div class="food-container">
+
+        <article class="food-card">
+            <h3>Fish and Chips</h3>
+            <p>A classic British dish served with
+               crispy battered fish and chips.</p>
+        </article>
+
+        <article class="food-card">
+            <h3>Borough Market</h3>
+            <p>Explore artisan food, fresh produce
+               and international street food.</p>
+        </article>
+
+        <article class="food-card">
+            <h3>Afternoon Tea</h3>
+            <p>Enjoy traditional tea, sandwiches,
+               scones and delicious cakes.</p>
+        </article>
+
+    </div>
+
+    <button id="foodButton">Show Food Tip</button>
+
+    <p id="foodTip" aria-live="polite"></p>
+</section>
+       <section id="travel">
+    <h2>Travel Information</h2>
+
+    <p>Explore London easily using its extensive
+       public transport network.</p>
+
+    <div class="table-container">
+        <table>
+            <caption>Getting Around London</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Transport</th>
+                    <th scope="col">Best For</th>
+                    <th scope="col">Payment</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>London Underground</td>
+                    <td>Fast city travel</td>
+                    <td>Oyster or contactless</td>
+                </tr>
+
+                <tr>
+                    <td>London Bus</td>
+                    <td>Sightseeing</td>
+                    <td>Oyster or contactless</td>
+                </tr>
+
+                <tr>
+                    <td>Elizabeth Line</td>
+                    <td>Airport and city connections</td>
+                    <td>Oyster or contactless on most routes</td>
+                </tr>
+
+                <tr>
+                    <td>Walking</td>
+                    <td>Exploring landmarks</td>
+                    <td>Free</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <a class="travel-link"
+       href="https://tfl.gov.uk/">
+        Plan Your Journey
+    </a>
+</section>
+
+       <section id="contact">
+    <h2>Contact Us</h2>
+
+    <p>Have a question about visiting London?
+       We'd love to hear from you.</p>
+
+    <form id="contactForm">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject" required>
+            <option value="">Select a subject</option>
+            <option value="attractions">Attractions</option>
+            <option value="food">Food and Drink</option>
+            <option value="travel">Travel Information</option>
+            <option value="other">Other Enquiry</option>
+        </select>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message"
+                  rows="5" placeholder="Write your message"
+                  required></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+
+        <p id="formMessage" aria-live="polite"></p>
+
+    </form>
+</section>
+
+       
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CityView London</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
